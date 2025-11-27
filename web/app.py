@@ -18,5 +18,9 @@ def square():
 	x = int(request.args.get('x', 1))
 	return json.dumps({'x': x * x})
 
+@app.route("/")
+def hello_world():
+	return "Hello from Flask !"
+
 if __name__ == '__main__':
 	app.run(debug=True,host='0.0.0.0', port=5000)
